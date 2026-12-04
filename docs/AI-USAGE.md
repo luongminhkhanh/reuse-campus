@@ -13,14 +13,14 @@
 
 | Hạng mục | Do AI tạo | Do sinh viên thực hiện |
 |---|---|---|
-| Đề tài và danh sách chức năng | – | Đưa ra tên dự án "ReUse Campus – Chợ đồ cũ sinh viên" và 5 nhóm chức năng (2026-11-27) |
+| Đề tài và danh sách chức năng | Sắp xếp câu trả lời của sinh viên thành mục 1.1 PROJECT.md | Đưa ra tên dự án "ReUse Campus – Chợ đồ cũ sinh viên" và 5 nhóm chức năng (2026-11-27); nêu vấn đề, các ý tưởng đã cân nhắc, lý do chọn đề tài (2026-12-04) |
 | Chọn công nghệ | Đề xuất và chọn Node.js + Express + SQLite (`node:sqlite`) + HTML/CSS/JS thuần | ✍️ |
 | Backend (`server.js`, `db.js`, `seed.js`, `security.js`, `constants.js`) | Toàn bộ mã | ✍️ |
 | Frontend (`public/`) | Toàn bộ mã | ✍️ |
 | Hệ thiết kế | Chuyển `DESIGN.md` thành CSS | Cung cấp `DESIGN.md` (✍️ nguồn của file này), chọn cách bo góc và màu nhãn |
 | Triển khai | Viết `deploy.sh`, hướng dẫn | Truy cập VPS sv27 qua cổng lab, chạy script, kiểm tra trang trên tên miền, phát hiện lỗi giao diện chưa cập nhật |
 | Git / GitHub | Khởi tạo repo, 2 commit đầu, tạo repo GitHub (với sự đồng ý) | Chọn chế độ public; commit và push thay đổi giao diện (`b6ea02d`) |
-| Kiểm thử | `tests/api.test.js` (24 ca), chạy và ghi kết quả | ✍️ Kiểm thử thủ công giao diện (TEST-REPORT mục 3) |
+| Kiểm thử | `tests/api.test.js` (24 ca); `tests/e2e/ui-check.js` (9 ca giao diện chạy tự động trên Edge, 19 ảnh); phát hiện và sửa B-04…B-07; ghi kết quả | Chọn làm kiểm thử giao diện trước (2026-12-04). ✍️ Thử trên điện thoại thật nếu có |
 | Hồ sơ `docs/` | Bản đầu tiên (2026-12-04) | ✍️ Brainstorm, lịch 4 tuần, theo dõi hằng tuần, phần kết quả thủ công |
 | Báo cáo, slide, thuyết trình | Không | ✍️ |
 

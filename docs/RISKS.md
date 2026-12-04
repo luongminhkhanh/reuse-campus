@@ -15,6 +15,7 @@ Mức độ: Xác suất (T/TB/C) × Ảnh hưởng (T/TB/C).
 | R-07 | Tìm kiếm tiếng Việt có dấu chưa phân biệt hoa/thường tốt (SQLite `LIKE` chỉ không phân biệt hoa/thường với ký tự ASCII) | TB / T | Gõ "giáo trình" không thấy "Giáo Trình" | Ghi trong hạn chế; hướng cải tiến: cột tìm kiếm chuẩn hoá bỏ dấu | Chấp nhận |
 | R-08 | Ảnh tải lên không được kiểm duyệt nội dung | T / TB | Ảnh không phù hợp | Cơ chế báo cáo + admin ẩn tin | Chấp nhận |
 | R-09 | Thiếu thời gian cho báo cáo và diễn tập | TB / C | Gần ngày thi chưa có bản nháp | Bắt đầu báo cáo sớm (W14), chốt tag trước ngày thi ít nhất 2 ngày | Mở |
+| R-10 | Nhu cầu người dùng chưa được kiểm chứng: chưa khảo sát trực tiếp sinh viên | TB / TB | Không trả lời được "có ai cần không" khi thuyết trình; chức năng không khớp nhu cầu thật | Khảo sát ngắn (Google Form) với sinh viên, ghi số người trả lời và kết quả thật vào PROJECT.md (việc W16) | Mở (ghi nhận 2026-12-04) |
 
 ## Tiêu chí chất lượng
 
@@ -22,6 +23,7 @@ Mức độ: Xác suất (T/TB/C) × Ảnh hưởng (T/TB/C).
 |---|---|---|
 | Kiểm thử API tự động | 100% ca đạt | 24/24 (2026-12-04) |
 | Mỗi user story bắt buộc (M) có ít nhất 1 ca kiểm thử | 100% | 10/10 ([PROJECT.md](PROJECT.md) mục 5) |
-| Kiểm thử thủ công giao diện | 100% ca đạt trên Chrome desktop + 1 điện thoại | Chưa kiểm tra |
+| Kiểm thử giao diện | 100% ca đạt trên trình duyệt desktop + màn hình điện thoại | 9/9 đạt trên Edge 158 (2026-12-04, tự động bằng Playwright); điện thoại mới **giả lập**, chưa thử máy thật |
+| Không có lỗi console khi dùng các luồng chính | 0 lỗi ngoài dự kiến | 0 (sau khi sửa favicon, B-04) |
 | Tương phản màu chữ/nền | ≥ 4.5:1 (WCAG AA) | Đạt với 21 cặp màu chính đã đo |
 | Không có mật khẩu thật / dữ liệu cá nhân thật trong repo | 0 | Đạt (chỉ có tài khoản mẫu giả) |

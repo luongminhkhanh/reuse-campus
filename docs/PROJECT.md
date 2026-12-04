@@ -3,6 +3,7 @@
 > Học phần CSE3045 · Dự án cá nhân cuối kỳ
 > Tạo: 2026-12-04 · Cập nhật lần cuối: 2026-12-04
 > Các mục đánh dấu ✍️ là nội dung sinh viên tự viết; không điền thay bằng nội dung giả định.
+> 2026-12-04: bổ sung mục 1.1 (ý tưởng, lý do chọn đề tài) theo trả lời của sinh viên.
 
 ## 1. Bài toán
 
@@ -10,10 +11,30 @@ Sinh viên thường xuyên phải mua mới giáo trình, đồ dùng phòng tr
 
 **ReUse Campus** là chợ đồ cũ dành cho sinh viên: đăng tin bán, trao đổi hoặc tặng; tìm theo danh mục và khoảng giá; đề xuất đổi đồ giữa hai người; đánh dấu tin đã giao dịch; đánh giá người dùng và báo cáo tin giả.
 
-### 1.1 Hình thành ý tưởng ✍️
-- Các ý tưởng đã cân nhắc:
-- Lý do chọn đề tài này:
-- Cách đã kiểm tra nhu cầu (hỏi bạn bè, khảo sát nhóm...):
+### 1.1 Hình thành ý tưởng
+
+*Ghi lại 2026-12-04 theo trả lời của sinh viên.*
+
+**Vấn đề quan sát được.** Sau mỗi kỳ học, sinh viên thường còn giáo trình, quần áo và đồ dùng cá nhân không dùng nữa, nhưng không biết bán hoặc trao đổi ở đâu. Hiện nay việc mua bán chủ yếu diễn ra trên Facebook Marketplace, các nhóm Facebook hoặc Zalo. Cách này có ba bất tiện:
+- thông tin phân tán ở nhiều nơi;
+- khó tìm kiếm theo loại đồ và mức giá;
+- khó kiểm chứng người mua, người bán.
+
+**Các ý tưởng đã cân nhắc**
+
+| Ý tưởng | Nhận xét | Chọn |
+|---|---|---|
+| Website quản lý công việc | Đề tài phổ biến, khó tạo điểm khác biệt | Không |
+| Hệ thống thi trắc nghiệm online | Đề tài phổ biến, khó tạo điểm khác biệt | Không |
+| Website quản lý thư viện | Đề tài phổ biến, khó tạo điểm khác biệt | Không |
+| **ReUse Campus – chợ đồ cũ sinh viên** | Giải quyết vấn đề thực tế của sinh viên; có nghiệp vụ riêng (trao đổi đồ, đánh giá uy tín, báo cáo tin giả) | **Có** |
+
+**Lý do chọn đề tài**
+1. Có tính ứng dụng thực tế, phù hợp với nhu cầu của sinh viên.
+2. Các chức năng mua bán, trao đổi và tặng đồ triển khai được trong khoảng 4 tuần.
+3. Giúp sinh viên tiết kiệm chi phí và góp phần bảo vệ môi trường nhờ tái sử dụng đồ.
+
+**Kiểm tra nhu cầu.** **Chưa khảo sát trực tiếp sinh viên.** Nhu cầu hiện dựa trên quan sát cá nhân, nên đây là một giả định chưa được kiểm chứng (xem rủi ro R-10 trong [RISKS.md](RISKS.md)). Việc tiếp theo là khảo sát sinh viên để đánh giá nhu cầu thực tế và điều chỉnh chức năng.
 
 ## 2. Người dùng và bên liên quan
 

@@ -48,7 +48,8 @@ Có sẵn: 12 tin (đủ 3 hình thức, 8 danh mục), 1 đề xuất trao đ�
 | Đánh dấu tin đã giao dịch | Đạt | TC-14, TC-16 |
 | Đánh giá người dùng | Đạt | TC-17, TC-18 |
 | Báo cáo tin giả | Đạt | TC-20…23 |
-| Giao diện trên điện thoại | Chưa kiểm tra thủ công | M-08 |
+| Giao diện trên điện thoại | Đạt trên màn hình giả lập iPhone 13; chưa thử máy thật | M-08 |
+| Dùng được bằng bàn phím (vòng focus) | Đạt | M-09 |
 
 ## 5. Hạn chế và lỗi còn lại
 
@@ -58,4 +59,4 @@ Có sẵn: 12 tin (đủ 3 hình thức, 8 danh mục), 1 đề xuất trao đ�
 - Tìm kiếm tiếng Việt chưa xử lý tốt chữ hoa có dấu (R-07).
 - Trình duyệt có thể giữ CSS/JS cũ tới 4 giờ sau khi cập nhật (R-05).
 - Mật khẩu admin mẫu nằm trong mã nguồn dữ liệu mẫu (R-03).
-- Chưa kiểm thử thủ công giao diện (TEST-REPORT mục 3).
+- Kiểm thử giao diện mới chạy tự động trên Edge và màn hình điện thoại giả lập; chưa thử Firefox, Safari và điện thoại thật (TEST-REPORT mục 3).

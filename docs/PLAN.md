@@ -17,7 +17,9 @@
 | 2026-11-27 | Viết `deploy.sh`, tạo repo GitHub, triển khai lên VPS sv27 | `2e2bb7b`; https://sv27.bcse-vju.com | Trang chủ và `/api/meta` trả về 200 qua tên miền: đạt |
 | 2026-11-27 | Đổi giao diện theo `DESIGN.md` (Rose, Liquid Glass) | `b6ea02d` | Đo tương phản WCAG 21 cặp màu: đạt sau khi chỉnh 3 cặp. Kiểm tra trực quan trên trình duyệt: ✍️ |
 | 2026-11-27 | Phát hiện trình duyệt giữ CSS cũ do Cloudflare đặt cache 4 giờ | – | Ghi vào [RISKS.md](RISKS.md) (R-05) |
-| 2026-12-04 | Thêm 24 ca kiểm thử API tự động, bộ hồ sơ `docs/` | commit ngày 2026-12-04 | `npm test`: 24/24 đạt |
+| 2026-12-04 | Thêm 24 ca kiểm thử API tự động, bộ hồ sơ `docs/` | `f825da6`, `777f9b3` | `npm test`: 24/24 đạt |
+| 2026-12-04 | Bổ sung mục ý tưởng / lý do chọn đề tài theo trả lời của sinh viên | (commit kèm đợt này) | Ghi nhận chưa khảo sát nhu cầu (R-10) |
+| 2026-12-04 | Kiểm thử giao diện E2E trên Edge, chụp 19 ảnh; phát hiện và sửa B-04 (favicon), B-05 (menu điện thoại trong suốt), B-06 (mất vòng focus), B-07 (test đạt giả) | (commit kèm đợt này) | Giao diện 9/9, API 24/24 đạt |
 
 ## 3. WBS / backlog
 
@@ -25,7 +27,7 @@
 
 | ID | Công việc | Phụ thuộc | Ước lượng | Trạng thái | Ngày xong |
 |---|---|---|---|---|---|
-| W1 | Ý tưởng, user story, yêu cầu ([PROJECT.md](PROJECT.md)) | – | 4 | Đã viết lại 2026-12-04; phần brainstorm ✍️ | ✍️ |
+| W1 | Ý tưởng, user story, yêu cầu ([PROJECT.md](PROJECT.md)) | – | 4 | Xong (mục 1.1 ý tưởng bổ sung theo trả lời của sinh viên) | 2026-12-04 |
 | W2 | Thiết kế dữ liệu, API, kiến trúc ([ARCHITECTURE.md](ARCHITECTURE.md)) | W1 | 4 | Xong | 2026-12-04 |
 | W3 | Backend: tài khoản, tin đăng, tìm kiếm | W2 | – | Xong | 2026-11-27 |
 | W4 | Backend: trao đổi, đã giao dịch, đánh giá, báo cáo, admin | W3 | – | Xong | 2026-11-27 |
@@ -33,13 +35,14 @@
 | W6 | Triển khai VPS (`deploy.sh`, PM2, nginx) | W5 | – | Xong | 2026-11-27 |
 | W7 | Giao diện theo DESIGN.md | W5 | – | Xong | 2026-11-27 |
 | W8 | Kiểm thử API tự động | W4 | 3 | Xong | 2026-12-04 |
-| W9 | Kiểm thử thủ công giao diện (desktop + điện thoại) theo [TEST-REPORT.md](TEST-REPORT.md) mục 3 | W7 | 3 | Chưa làm | ✍️ |
+| W9 | Kiểm thử giao diện (desktop + điện thoại) theo [TEST-REPORT.md](TEST-REPORT.md) mục 3 | W7 | 3 | Xong bằng script E2E trên Edge, 9/9 đạt; còn thử trên điện thoại thật | 2026-12-04 |
 | W10 | Đọc hiểu toàn bộ mã nguồn, ghi chú giải thích | – | 8 | Chưa làm | ✍️ |
 | W11 | Sửa lỗi phát hiện ở W9; cập nhật bản trên VPS | W9 | 3 | Chưa làm | ✍️ |
 | W12 | Đổi mật khẩu admin trên bản demo (R-03) | W6 | 0.5 | Chưa làm | ✍️ |
 | W13 | Gắn tag phiên bản nộp, cập nhật [RELEASE.md](RELEASE.md) | W9–W12 | 0.5 | Chưa làm | ✍️ |
 | W14 | Viết báo cáo 20–30 trang | W1–W13 | 16 | Chưa làm | ✍️ |
 | W15 | Slide + kịch bản demo + diễn tập trả lời câu hỏi | W14 | 6 | Chưa làm | ✍️ |
+| W16 | Khảo sát nhu cầu sinh viên (Google Form ~10 câu), tổng hợp kết quả vào PROJECT.md (R-10) | W1 | 3 | Chưa làm | ✍️ |
 
 ## 4. Lịch 4 tuần ✍️
 
@@ -73,6 +76,8 @@ Mỗi tuần thêm một mục, không sửa mục cũ.
 |---|---|---|---|
 | 2026-11-27 | Áp dụng `DESIGN.md` cho toàn bộ giao diện | Yêu cầu thiết kế thống nhất | Chỉ đổi CSS, không đổi chức năng |
 | 2026-12-04 | Thêm biến môi trường `DB_PATH`, `UPLOAD_DIR`; `server.js` export `app` | Để kiểm thử tự động không đụng dữ liệu thật | Không đổi hành vi khi chạy `npm start` |
+| 2026-12-04 | Thêm `playwright-core` (devDependency), lệnh `npm run test:ui`; server phục vụ `/uploads` từ `UPLOAD_DIR` | Kiểm thử giao diện tự động | Không ảnh hưởng bản triển khai (`deploy.sh` cài `--omit=dev`) |
+| 2026-12-04 | Menu điện thoại dùng nền đặc thay vì kính mờ | Lỗi B-05; DESIGN.md yêu cầu menu có độ phủ mạnh | Lệch nhẹ khỏi phong cách Liquid Glass ở menu điện thoại, đổi lại dễ đọc |
 
 ## 7. Quy ước Git (quản lý cấu hình)
 

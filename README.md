@@ -27,6 +27,7 @@ Cần **Node.js 22.13 trở lên** (dùng SQLite có sẵn trong Node, không ph
 npm install
 npm start        # hoặc: npm run dev  (tự khởi động lại khi sửa code)
 npm test         # chạy 24 ca kiểm thử API tự động
+npm run test:ui  # chạy 9 ca kiểm thử giao diện trên Microsoft Edge, ảnh lưu ở docs/evidence/
 ```
 
 Mở trình duyệt: <http://localhost:3000>

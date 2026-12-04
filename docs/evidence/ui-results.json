@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-04T13:44:53.136Z",
+  "browser": "msedge 158.0.4370.45",
+  "node": "v26.13.1",
+  "passed": 9,
+  "total": 9,
+  "consoleErrorsUnexpected": [],
+  "consoleErrorsExpected": [
+    {
+      "case": "M-05",
+      "page": "http://127.0.0.1:59119/listing.html?id=4",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "case": "M-05",
+      "page": "http://127.0.0.1:59119/listing.html?id=4",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    }
+  ],
+  "results": [
+    {
+      "id": "M-01",
+      "title": "Lọc theo khoảng giá, sắp xếp và danh mục trên trang chủ",
+      "result": "Đạt",
+      "notes": "URL: ?category=sach&max=100000&sort=price_desc; 2 tin, khớp CSDL; giá ≤ 100.000 và giảm dần",
+      "shots": [
+        "M-01a-trang-chu.jpg",
+        "M-01b-loc-sach-duoi-100k.jpg"
+      ],
+      "ms": 1231
+    },
+    {
+      "id": "M-02",
+      "title": "Đăng tin bán có ảnh",
+      "result": "Đạt",
+      "notes": "Tin #13 lưu giá 70.000 đ, ảnh 1796391877222-310742abb6cd.png hiển thị được",
+      "shots": [
+        "M-02a-form-dang-tin.jpg",
+        "M-02b-chi-tiet-tin-moi.jpg"
+      ],
+      "ms": 1225
+    },
+    {
+      "id": "M-03",
+      "title": "Gửi đề xuất trao đổi và chủ tin đồng ý đổi",
+      "result": "Đạt",
+      "notes": "Tin #3 và #9 → đã giao dịch; đề xuất cạnh tranh của Bình tự chuyển \"Bị từ chối\"",
+      "shots": [
+        "M-03a-gui-de-xuat.jpg",
+        "M-03b-de-xuat-nhan-duoc.jpg",
+        "M-03c-sau-khi-dong-y.jpg",
+        "M-03d-tin-da-giao-dich.jpg"
+      ],
+      "ms": 1461
+    },
+    {
+      "id": "M-04",
+      "title": "Đánh giá người cùng giao dịch",
+      "result": "Đạt",
+      "notes": "Đánh giá Lê Minh Chi 5 sao; hồ sơ hiện 5 (2 đánh giá), khớp CSDL",
+      "shots": [
+        "M-04a-form-danh-gia.jpg",
+        "M-04b-ho-so-sau-danh-gia.jpg"
+      ],
+      "ms": 1113
+    },
+    {
+      "id": "M-05",
+      "title": "Ba tài khoản báo cáo thì tin tự ẩn",
+      "result": "Đạt",
+      "notes": "Báo cáo thứ 3 → tin #4 ẩn khỏi trang chủ; khách mở link thấy \"đã bị ẩn\"",
+      "shots": [
+        "M-05a-form-bao-cao.jpg",
+        "M-05b-khach-xem-tin-bi-an.jpg"
+      ],
+      "ms": 1796
+    },
+    {
+      "id": "M-06",
+      "title": "Quản trị viên bỏ qua báo cáo, tin hiện lại",
+      "result": "Đạt",
+      "notes": "Sau khi bỏ qua: báo cáo chuyển \"Đã bỏ qua\", tin #4 hiện lại trên trang chủ",
+      "shots": [
+        "M-06a-trang-kiem-duyet.jpg"
+      ],
+      "ms": 1346
+    },
+    {
+      "id": "M-07",
+      "title": "Tiêu đề chứa mã HTML/JS không được thực thi (XSS)",
+      "result": "Đạt",
+      "notes": "Tiêu đề hiện nguyên văn ở trang chi tiết và trang chủ; không có alert nào",
+      "shots": [
+        "M-07-xss-hien-dang-chu.jpg"
+      ],
+      "ms": 757
+    },
+    {
+      "id": "M-08",
+      "title": "Giao diện điện thoại (giả lập iPhone 13, 390×844)",
+      "result": "Đạt",
+      "notes": "Không tràn ngang ở 5 trang; menu ☰ mở được; nút chính cao 44px",
+      "shots": [
+        "M-08a-mobile-trang-chu.jpg",
+        "M-08b-mobile-menu.jpg",
+        "M-08c-mobile-dang-tin.jpg",
+        "M-08d-mobile-chi-tiet.jpg"
+      ],
+      "ms": 4053
+    },
+    {
+      "id": "M-09",
+      "title": "Dùng phím Tab: mọi phần tử được focus đều có vòng focus",
+      "result": "Đạt",
+      "notes": "14 lần Tab, cả 14 phần tử có vòng focus (♻ReUse CampusChợ đồ cũ s → Khám phá → ＋ Đăng tin → Đăng nhập → ＋ Đăng tin ngay …)",
+      "shots": [
+        "M-09-vong-focus-ban-phim.jpg"
+      ],
+      "ms": 4851
+    }
+  ]
+}
