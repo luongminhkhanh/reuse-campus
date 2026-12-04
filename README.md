@@ -1,6 +1,23 @@
 # ♻ ReUse Campus – Chợ đồ cũ sinh viên
 
-Website để sinh viên **bán, trao đổi và tặng** đồ cũ cho nhau.
+Website để sinh viên **bán, trao đổi và tặng** đồ cũ cho nhau. Dự án cá nhân cuối kỳ học phần CSE3045.
+
+- **Demo:** https://sv27.bcse-vju.com
+- **Bài toán:** mua bán đồ cũ của sinh viên hiện rời rạc trên mạng xã hội: khó tìm theo danh mục, giá; không có cách đổi đồ lấy đồ; khó biết ai uy tín; tin lừa đảo khó gỡ. Chi tiết: [docs/PROJECT.md](docs/PROJECT.md).
+- **Stack:** Node.js · Express 5 · SQLite (`node:sqlite`) · HTML/CSS/JS thuần · PM2 + nginx trên VPS Ubuntu.
+
+## Hồ sơ dự án
+
+| Tài liệu | Nội dung |
+|---|---|
+| [docs/PROJECT.md](docs/PROJECT.md) | Bài toán, phạm vi, user story, tiêu chí chấp nhận, yêu cầu phi chức năng |
+| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Kiến trúc, dữ liệu, API, luồng xử lý, bảo mật, lý do chọn stack |
+| [docs/PLAN.md](docs/PLAN.md) | Mốc đã làm, WBS/backlog, lịch 4 tuần, theo dõi tiến độ, quy ước Git |
+| [docs/RISKS.md](docs/RISKS.md) | Rủi ro, ứng phó, tiêu chí chất lượng |
+| [docs/TEST-REPORT.md](docs/TEST-REPORT.md) | Ca kiểm thử, kết quả, lỗi đã ghi nhận |
+| [docs/RELEASE.md](docs/RELEASE.md) | Phiên bản bàn giao, dữ liệu thử, tính năng đạt/chưa đạt, hạn chế |
+| [docs/AI-USAGE.md](docs/AI-USAGE.md) | Phần tự làm, thư viện và công cụ AI đã dùng |
+| [DESIGN.md](DESIGN.md) | Hệ thiết kế giao diện |
 
 ## Chạy dự án
 
@@ -9,6 +26,7 @@ Cần **Node.js 22.13 trở lên** (dùng SQLite có sẵn trong Node, không ph
 ```bash
 npm install
 npm start        # hoặc: npm run dev  (tự khởi động lại khi sửa code)
+npm test         # chạy 24 ca kiểm thử API tự động
 ```
 
 Mở trình duyệt: <http://localhost:3000>
@@ -59,8 +77,15 @@ public/
   js/common.js   Hàm dùng chung (gọi API, header, thẻ tin...)
   js/<trang>.js  Logic riêng từng trang
   uploads/       Ảnh người dùng tải lên
+tests/           Kiểm thử API tự động (node:test)
+docs/            Hồ sơ dự án
+deploy.sh        Cài đặt / cập nhật trên VPS Ubuntu
 data/reuse.db    CSDL (tự tạo)
 ```
+
+## Phần tự làm và công cụ hỗ trợ
+
+Mã nguồn được tạo với sự hỗ trợ của Claude Code (AI). Phân định chi tiết phần do AI tạo và phần sinh viên thực hiện, cùng các thư viện sử dụng: [docs/AI-USAGE.md](docs/AI-USAGE.md).
 
 ## Cơ sở dữ liệu
 

@@ -1,0 +1,83 @@
+# Kế hoạch và theo dõi tiến độ – ReUse Campus
+
+> Tạo: 2026-12-04. Ghi ngày thật mỗi lần cập nhật; **không sửa lại các dòng cũ**, chỉ thêm dòng mới, để giữ dấu vết kế hoạch ban đầu.
+> Mục ✍️ do sinh viên điền theo thực tế.
+
+## 1. Ghi chú trung thực về tiến trình
+
+- Kế hoạch này được **viết lần đầu ngày 2026-12-04**, sau khi phần lớn mã nguồn đã được tạo ngày 2026-11-27. Trước đó không có kế hoạch bằng văn bản trong repo.
+- Mã nguồn được tạo với sự hỗ trợ của công cụ AI (xem [AI-USAGE.md](AI-USAGE.md)).
+- Lịch sử Git dưới đây là lịch sử thật, không chỉnh ngày, không tạo commit hồi tố.
+
+## 2. Mốc đã diễn ra (lấy từ Git và nhật ký làm việc)
+
+| Ngày | Việc đã làm | Commit / bằng chứng | Kết quả kiểm chứng |
+|---|---|---|---|
+| 2026-11-27 | Xác định đề tài và 5 chức năng chính; xây dựng backend (Express + SQLite), frontend 7 trang, dữ liệu mẫu | `fb5ba50` | Đã chạy thử các luồng API bằng curl (đăng nhập, đăng tin, tìm kiếm, trao đổi, đánh giá, báo cáo, admin): đạt |
+| 2026-11-27 | Viết `deploy.sh`, tạo repo GitHub, triển khai lên VPS sv27 | `2e2bb7b`; https://sv27.bcse-vju.com | Trang chủ và `/api/meta` trả về 200 qua tên miền: đạt |
+| 2026-11-27 | Đổi giao diện theo `DESIGN.md` (Rose, Liquid Glass) | `b6ea02d` | Đo tương phản WCAG 21 cặp màu: đạt sau khi chỉnh 3 cặp. Kiểm tra trực quan trên trình duyệt: ✍️ |
+| 2026-11-27 | Phát hiện trình duyệt giữ CSS cũ do Cloudflare đặt cache 4 giờ | – | Ghi vào [RISKS.md](RISKS.md) (R-05) |
+| 2026-12-04 | Thêm 24 ca kiểm thử API tự động, bộ hồ sơ `docs/` | commit ngày 2026-12-04 | `npm test`: 24/24 đạt |
+
+## 3. WBS / backlog
+
+Ước lượng tính bằng giờ. Phần đã xong ghi theo thực tế; phần còn lại là **đề xuất**, sinh viên điều chỉnh.
+
+| ID | Công việc | Phụ thuộc | Ước lượng | Trạng thái | Ngày xong |
+|---|---|---|---|---|---|
+| W1 | Ý tưởng, user story, yêu cầu ([PROJECT.md](PROJECT.md)) | – | 4 | Đã viết lại 2026-12-04; phần brainstorm ✍️ | ✍️ |
+| W2 | Thiết kế dữ liệu, API, kiến trúc ([ARCHITECTURE.md](ARCHITECTURE.md)) | W1 | 4 | Xong | 2026-12-04 |
+| W3 | Backend: tài khoản, tin đăng, tìm kiếm | W2 | – | Xong | 2026-11-27 |
+| W4 | Backend: trao đổi, đã giao dịch, đánh giá, báo cáo, admin | W3 | – | Xong | 2026-11-27 |
+| W5 | Frontend 7 trang | W3, W4 | – | Xong | 2026-11-27 |
+| W6 | Triển khai VPS (`deploy.sh`, PM2, nginx) | W5 | – | Xong | 2026-11-27 |
+| W7 | Giao diện theo DESIGN.md | W5 | – | Xong | 2026-11-27 |
+| W8 | Kiểm thử API tự động | W4 | 3 | Xong | 2026-12-04 |
+| W9 | Kiểm thử thủ công giao diện (desktop + điện thoại) theo [TEST-REPORT.md](TEST-REPORT.md) mục 3 | W7 | 3 | Chưa làm | ✍️ |
+| W10 | Đọc hiểu toàn bộ mã nguồn, ghi chú giải thích | – | 8 | Chưa làm | ✍️ |
+| W11 | Sửa lỗi phát hiện ở W9; cập nhật bản trên VPS | W9 | 3 | Chưa làm | ✍️ |
+| W12 | Đổi mật khẩu admin trên bản demo (R-03) | W6 | 0.5 | Chưa làm | ✍️ |
+| W13 | Gắn tag phiên bản nộp, cập nhật [RELEASE.md](RELEASE.md) | W9–W12 | 0.5 | Chưa làm | ✍️ |
+| W14 | Viết báo cáo 20–30 trang | W1–W13 | 16 | Chưa làm | ✍️ |
+| W15 | Slide + kịch bản demo + diễn tập trả lời câu hỏi | W14 | 6 | Chưa làm | ✍️ |
+
+## 4. Lịch 4 tuần ✍️
+
+Ngày thi: ✍️ (theo thông báo học phần)
+
+| Tuần / thời gian | Công việc và mục tiêu tự đặt | Đầu ra dự kiến | Thời lượng / phụ thuộc | Kết quả thực tế và điều chỉnh |
+|---|---|---|---|---|
+| Tuần 1 (✍️ ngày) | ✍️ | ✍️ | ✍️ | ✍️ |
+| Tuần 2 (✍️ ngày) | ✍️ | ✍️ | ✍️ | ✍️ |
+| Tuần 3 (✍️ ngày) | ✍️ | ✍️ | ✍️ | ✍️ |
+| Tuần 4 (✍️ ngày) | ✍️ | ✍️ | ✍️ | ✍️ |
+| Ngày thi | Nộp dự án, báo cáo; thuyết trình và demo | Tag phiên bản nộp, báo cáo, slide | Theo lịch thi | ✍️ |
+
+## 5. Theo dõi tiến độ hằng tuần
+
+Mỗi tuần thêm một mục, không sửa mục cũ.
+
+```text
+### YYYY-MM-DD
+- Đã làm:
+- Commit:
+- Kết quả kiểm chứng (đạt / chưa đạt / chưa kiểm tra):
+- Vướng mắc / rủi ro mới:
+- Thay đổi so với kế hoạch và lý do:
+- Việc tuần tới:
+```
+
+## 6. Nhật ký thay đổi phạm vi
+
+| Ngày | Thay đổi | Lý do | Ảnh hưởng |
+|---|---|---|---|
+| 2026-11-27 | Áp dụng `DESIGN.md` cho toàn bộ giao diện | Yêu cầu thiết kế thống nhất | Chỉ đổi CSS, không đổi chức năng |
+| 2026-12-04 | Thêm biến môi trường `DB_PATH`, `UPLOAD_DIR`; `server.js` export `app` | Để kiểm thử tự động không đụng dữ liệu thật | Không đổi hành vi khi chạy `npm start` |
+
+## 7. Quy ước Git (quản lý cấu hình)
+
+- Nhánh `main` luôn chạy được; thay đổi lớn làm trên nhánh `feature/<tên>` rồi gộp vào.
+- Mỗi commit là một thay đổi có ý nghĩa; thông điệp tiếng Việt, bắt đầu bằng động từ: `Thêm …`, `Sửa lỗi …`, `Cập nhật hồ sơ …`, `Kiểm thử …`.
+- Chạy `npm test` trước khi commit thay đổi ở `server.js`, `db.js`.
+- Không commit: `node_modules/`, `data/*.db`, `public/uploads/*`, mật khẩu thật (đã có trong `.gitignore`).
+- Phiên bản nộp được đánh dấu bằng tag `vX.Y.Z` (xem [RELEASE.md](RELEASE.md)).
