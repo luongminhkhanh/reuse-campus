@@ -2,10 +2,11 @@ const { DatabaseSync } = require('node:sqlite');
 const path = require('path');
 const fs = require('fs');
 
-const DATA_DIR = path.join(__dirname, 'data');
-fs.mkdirSync(DATA_DIR, { recursive: true });
+// DB_PATH cho phép dùng CSDL riêng (ví dụ khi chạy kiểm thử tự động)
+const DB_FILE = process.env.DB_PATH || path.join(__dirname, 'data', 'reuse.db');
+fs.mkdirSync(path.dirname(DB_FILE), { recursive: true });
 
-const db = new DatabaseSync(path.join(DATA_DIR, 'reuse.db'));
+const db = new DatabaseSync(DB_FILE);
 
 db.exec(`
 PRAGMA foreign_keys = ON;

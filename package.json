@@ -7,6 +7,7 @@
   "scripts": {
     "start": "node server.js",
     "dev": "node --watch server.js",
+    "test": "node --test --test-reporter=spec tests/",
     "reset-db": "node -e \"require('fs').rmSync('data/reuse.db',{force:true});console.log('Đã xoá CSDL, chạy lại npm start để tạo dữ liệu mẫu')\""
   },
   "engines": { "node": ">=22.13" },

@@ -11,7 +11,7 @@ const { hashPassword, verifyPassword } = require('./security');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
-const UPLOAD_DIR = path.join(__dirname, 'public', 'uploads');
+const UPLOAD_DIR = process.env.UPLOAD_DIR || path.join(__dirname, 'public', 'uploads');
 fs.mkdirSync(UPLOAD_DIR, { recursive: true });
 
 /* ================== Tiện ích ================== */
@@ -559,6 +559,11 @@ app.use((err, req, res, next) => {
   res.status(status).json({ error: status === 500 ? 'Lỗi máy chủ, vui lòng thử lại' : err.message });
 });
 
-app.listen(PORT, () => {
-  console.log(`♻  ReUse Campus đang chạy tại http://localhost:${PORT}`);
-});
+// Chỉ mở cổng khi chạy trực tiếp (node server.js); khi test thì file test tự mở cổng
+if (require.main === module) {
+  app.listen(PORT, () => {
+    console.log(`♻  ReUse Campus đang chạy tại http://localhost:${PORT}`);
+  });
+}
+
+module.exports = app;
