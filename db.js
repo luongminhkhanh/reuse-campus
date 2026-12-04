@@ -101,4 +101,11 @@ if (db.prepare('SELECT COUNT(*) AS c FROM users').get().c === 0) {
   console.log('✔ Đã tạo dữ liệu mẫu');
 }
 
+// Nếu có biến môi trường ADMIN_PASSWORD thì cập nhật mật khẩu cho tài khoản admin
+if (process.env.ADMIN_PASSWORD) {
+  const { hashPassword } = require('./security');
+  db.prepare("UPDATE users SET password_hash = ? WHERE role = 'admin'")
+    .run(hashPassword(process.env.ADMIN_PASSWORD));
+}
+
 module.exports = { db, transaction };

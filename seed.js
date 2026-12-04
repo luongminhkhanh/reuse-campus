@@ -6,7 +6,7 @@ module.exports = function seed(db) {
     'INSERT INTO users (name, email, password_hash, school, phone, role) VALUES (?, ?, ?, ?, ?, ?)'
   );
   const pw = hashPassword('123456');
-  addUser.run('Quản trị viên', 'admin@reusecampus.vn', hashPassword('admin123'), 'Ban quản trị', null, 'admin');
+  addUser.run('Quản trị viên', 'admin@reusecampus.vn', hashPassword(process.env.ADMIN_PASSWORD || 'admin123'), 'Ban quản trị', null, 'admin');
   const an   = addUser.run('Nguyễn Văn An', 'an@sv.edu.vn',   pw, 'ĐH Bách Khoa',        '0901234567', 'user').lastInsertRowid;
   const binh = addUser.run('Trần Thị Bình', 'binh@sv.edu.vn', pw, 'ĐH Kinh tế Quốc dân', '0912345678', 'user').lastInsertRowid;
   const chi  = addUser.run('Lê Minh Chi',   'chi@sv.edu.vn',  pw, 'ĐH Sư phạm',          '0987654321', 'user').lastInsertRowid;
