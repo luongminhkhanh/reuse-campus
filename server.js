@@ -65,6 +65,7 @@ function removeImage(filename) {
 /* ================== Middleware ================== */
 
 app.use(express.static(path.join(__dirname, 'public')));
+app.use('/uploads', express.static(UPLOAD_DIR)); // khi UPLOAD_DIR nằm ngoài public/ (lúc kiểm thử)
 app.use(express.json({ limit: '100kb' }));
 app.use(session({
   secret: process.env.SESSION_SECRET || crypto.randomBytes(32).toString('hex'),

@@ -559,6 +559,22 @@ details.report[open] summary { margin-bottom: var(--s-md); }
 .toast.error { background: rgba(185, 28, 28, .95); }
 @keyframes toast-in { from { opacity: 0; transform: translateY(8px); } }
 
+/* ---------- Vòng focus bàn phím luôn thắng bóng trang trí (lỗi B-06) ----------
+   .btn.primary, .chip.active, .nav a.active, .tab.active khai báo box-shadow riêng
+   với độ ưu tiên cao hơn :focus-visible nên trước đây che mất vòng focus. */
+.nav a:focus-visible, .nav a.active:focus-visible,
+.btn:focus-visible, .btn.primary:focus-visible, .btn.danger:focus-visible,
+.chip:focus-visible, .chip.active:focus-visible,
+.tab:focus-visible, .tab.active:focus-visible,
+.card:focus-visible, .menu-toggle:focus-visible, .demo-accounts button:focus-visible {
+  box-shadow: var(--focus-ring);
+}
+.hero .btn:focus-visible { box-shadow: 0 0 0 3px var(--primary-strong), 0 0 0 6px #fff; }
+input:focus-visible, select:focus-visible, textarea:focus-visible {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(225, 29, 72, .3);
+}
+
 /* ---------- Dự phòng: trình duyệt không có blur / giảm trong suốt ---------- */
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
   .site-header .container, .filters, .tabs, .stat, .nav { background: rgba(255, 241, 242, .97); }
@@ -595,11 +611,11 @@ details.report[open] summary { margin-bottom: var(--s-md); }
     display: none; position: absolute; top: calc(100% + var(--s-sm)); left: 0; right: 0;
     flex-direction: column; align-items: stretch; gap: 2px; padding: var(--s-sm);
     border-radius: 20px;
-    background: rgba(255, 241, 242, .95);
-    backdrop-filter: var(--glass-blur);
-    -webkit-backdrop-filter: var(--glass-blur);
-    border: 1px solid var(--glass-rim);
-    box-shadow: var(--glass-shadow);
+    /* Nền đặc: menu nằm trong header đã có backdrop-filter, Chromium không làm mờ lồng nhau
+       nên nền trong suốt sẽ để lộ chữ hero phía sau (lỗi B-05) */
+    background: var(--surface);
+    border: 1px solid var(--line-strong);
+    box-shadow: 0 16px 40px rgba(76, 5, 25, .22), inset 0 1px 0 #fff;
   }
   .nav.open { display: flex; }
   .nav a { min-height: 44px; }
