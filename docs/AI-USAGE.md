@@ -29,7 +29,7 @@ Liệt kê theo ngày, kèm commit, ví dụ: đọc hiểu module nào, tự s�
 
 | Ngày | Việc đã tự làm | Commit |
 |---|---|---|
-| | | |
+| 2026-12-04 | (a) Mật khẩu admin lấy từ biến môi trường `ADMIN_PASSWORD`: sửa `seed.js`, thêm khối cập nhật mật khẩu trong `db.js`, tự thử đăng nhập, commit. AI hướng dẫn từng bước và review code; sinh viên tự gõ code, chạy thử và commit | `e0e2e9c` |
 
 ## 3. Thư viện và nguồn tái sử dụng
 
