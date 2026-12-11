@@ -38,7 +38,7 @@
 | W9 | Kiểm thử giao diện (desktop + điện thoại) theo [TEST-REPORT.md](TEST-REPORT.md) mục 3 | W7 | 3 | Xong bằng script E2E trên Edge, 9/9 đạt; còn thử trên điện thoại thật | 2026-12-04 |
 | W10 | Đọc hiểu toàn bộ mã nguồn, ghi chú giải thích | – | 8 | Chưa làm | ✍️ |
 | W11 | Sửa lỗi phát hiện ở W9; cập nhật bản trên VPS | W9 | 3 | Chưa làm | ✍️ |
-| W12 | Đổi mật khẩu admin trên bản demo (R-03) | W6 | 0.5 | Code xong (`e0e2e9c`, sinh viên tự làm); còn đặt mật khẩu trên VPS | 2026-12-04 |
+| W12 | Đổi mật khẩu admin trên bản demo (R-03) | W6 | 0.5 | Xong: code (`e0e2e9c`, sinh viên tự làm) + đặt mật khẩu trên VPS | 2026-12-04 |
 | W13 | Gắn tag phiên bản nộp, cập nhật [RELEASE.md](RELEASE.md) | W9–W12 | 0.5 | Chưa làm | ✍️ |
 | W14 | Viết báo cáo 20–30 trang | W1–W13 | 16 | Chưa làm | ✍️ |
 | W15 | Slide + kịch bản demo + diễn tập trả lời câu hỏi | W14 | 6 | Chưa làm | ✍️ |
@@ -82,6 +82,7 @@ Mỗi tuần thêm một mục, không sửa mục cũ.
 | 2026-11-27 | Áp dụng `DESIGN.md` cho toàn bộ giao diện | Yêu cầu thiết kế thống nhất | Chỉ đổi CSS, không đổi chức năng |
 | 2026-12-04 | Thêm biến môi trường `DB_PATH`, `UPLOAD_DIR`; `server.js` export `app` | Để kiểm thử tự động không đụng dữ liệu thật | Không đổi hành vi khi chạy `npm start` |
 | 2026-12-04 | Thêm `playwright-core` (devDependency), lệnh `npm run test:ui`; server phục vụ `/uploads` từ `UPLOAD_DIR` | Kiểm thử giao diện tự động | Không ảnh hưởng bản triển khai (`deploy.sh` cài `--omit=dev`) |
+| 2026-12-04 | **Bỏ** (b) chống cache CSS/JS và (c) sửa tin khỏi phạm vi bản nộp | Ngày thi là 05/12; ưu tiên báo cáo, slide | R-05 vẫn mở (dùng Ctrl + F5 khi demo); "sửa tin" giữ trong hướng phát triển |
 | 2026-12-04 | Menu điện thoại dùng nền đặc thay vì kính mờ | Lỗi B-05; DESIGN.md yêu cầu menu có độ phủ mạnh | Lệch nhẹ khỏi phong cách Liquid Glass ở menu điện thoại, đổi lại dễ đọc |
 
 ## 7. Quy ước Git (quản lý cấu hình)
