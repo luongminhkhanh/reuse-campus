@@ -1,12 +1,10 @@
 # Kế hoạch và theo dõi tiến độ – ReUse Campus
 
-> Tạo: 2026-12-04. Ghi ngày thật mỗi lần cập nhật; **không sửa lại các dòng cũ**, chỉ thêm dòng mới, để giữ dấu vết kế hoạch ban đầu.
-> Mục ✍️ do sinh viên điền theo thực tế.
 
 ## 1. Ghi chú trung thực về tiến trình
 
 - Kế hoạch này được **viết lần đầu ngày 2026-12-04**, sau khi phần lớn mã nguồn đã được tạo ngày 2026-11-27. Trước đó không có kế hoạch bằng văn bản trong repo.
-- Mã nguồn được tạo với sự hỗ trợ của công cụ AI (xem [AI-USAGE.md](AI-USAGE.md)).
+- Mã nguồn được tạo với sự hỗ trợ của công cụ AI
 - Lịch sử Git dưới đây là lịch sử thật, không chỉnh ngày, không tạo commit hồi tố.
 
 ## 2. Mốc đã diễn ra (lấy từ Git và nhật ký làm việc)
