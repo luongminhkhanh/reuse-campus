@@ -1,9 +1,5 @@
 # Khởi tạo dự án và yêu cầu – ReUse Campus
 
-> Học phần CSE3045 · Dự án cá nhân cuối kỳ
-> Tạo: 2026-12-04 · Cập nhật lần cuối: 2026-12-04
-> Các mục đánh dấu ✍️ là nội dung sinh viên tự viết; không điền thay bằng nội dung giả định.
-> 2026-12-04: bổ sung mục 1.1 (ý tưởng, lý do chọn đề tài) theo trả lời của sinh viên.
 
 ## 1. Bài toán
 
