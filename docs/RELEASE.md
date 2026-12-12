@@ -34,7 +34,7 @@ Tạo tự động lần chạy đầu (`seed.js`). Đều là tài khoản gi�
 | Vai trò | Email | Mật khẩu |
 |---|---|---|
 | Sinh viên | an@sv.edu.vn, binh@sv.edu.vn, chi@sv.edu.vn | 123456 |
-| Quản trị viên | admin@reusecampus.vn | admin123 (✍️ đổi trên bản demo công khai, xem R-03) |
+| Quản trị viên | admin@reusecampus.vn | Lmk020905 |
 
 Có sẵn: 12 tin (đủ 3 hình thức, 8 danh mục), 1 đề xuất trao đổi đang chờ (Bình → An), 1 giao dịch đã đánh giá hai chiều, 1 tin bị báo cáo.
 
